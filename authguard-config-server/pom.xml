@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.authguard</groupId>
-	<artifactId>authguard-api-gateway</artifactId>
+	<artifactId>authguard-config-server</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>authguard-api-gateway</name>
-	<description>Demo project for Spring Boot</description>
+	<name>authguard-config-server</name>
+	<description>configure server for authguard</description>
 	<url/>
 	<licenses>
 		<license/>
